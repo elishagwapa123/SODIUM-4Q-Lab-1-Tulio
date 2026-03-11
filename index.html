@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+
+    <meta charset="UTF-8">
+    <meta name="author" content="Elisha Alexandrea">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<form name="checkout-grocery" action="checkout.html" onsubmit="return validateForm()">
+
+<h1>Welcome to our grocery store!</h1>
+
+<p>Please enter your name.</p>
+
+<label for="costumer">Name of costumer:</label>
+<input type="text" name="costumer" id="costumer" required pattern="[A-Za-z\d_\.]*">
+
+<br><br>
+
+<h3>Item prices:</h3>
+
+<p>Dubai Chewy Cookie - 150 pesos</p>
+<p>Matcha Powder 100g - 250 pesos</p>
+
+<br>
+
+<h4>Input how many items you would like!</h4>
+
+<br>
+
+<label for="dubaicookieItems">Dubai Chewy Cookie:</label>
+<input type="number" name="dubaicookieItems" id="dubaicookieItems" required min="0">
+
+<br><br>
+
+<label for="matchaItems">Matcha Powder 100g:</label>
+<input type="number" name="matchaItems" id="matchaItems" required min="0">
+
+<br><br>
+
+<p>How much money do you have for payment?</p>
+
+<label for="moneyAmount">Amount of money:</label>
+<input type="number" name="moneyAmount" id="moneyAmount" required>
+
+<br><br>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+
+<script src="index.js"></script>
+
+</body>
+</html>
